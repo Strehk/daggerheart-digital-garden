@@ -14,5 +14,8 @@
 - Sehr dünn besiedelt.
 - Eher Reisende und Außenposten ([[04 - Welt/Orte/Schauplätze/Nygaard Außenposten\|Nygaard Außenposten]]) als feste Gemeinschaften.
 
+## Was wir wissen
+- **Wer die Asche Tundra überqueren will, muss eine Maske tragen** (laut [[03 - NPCs/Amelie\|Amelie]], [[05 - Sessions/Session 08 - Cornelius\|Session 8]]). Amelie hat uns Masken besorgt.
+
 > [!note] Vermutung
-> 
+> - Wozu die Maske? Asche in der Luft — oder ein Brauch, eine Regel, etwas, vor dem man sein Gesicht verbergen muss?

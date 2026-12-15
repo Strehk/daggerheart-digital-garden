@@ -73,6 +73,7 @@ Yuki ist eine **Jägerin und Späherin**, die der Party beigetreten ist, weil si
 - **[[05 - Sessions/Session 05 - Das Sonnentheater\|Session 5]]:** Im [[04 - Welt/Orte/Schauplätze/Sonnentheater\|Sonnentheater]] dabei — Harandil, Battlebox, Verfolgungsjagd, Gespräch durch den Saal.
 - **[[05 - Sessions/Session 06 - Geschwisterschaft des Sommers\|Session 6]]:** Nicht dabei.
 - **[[05 - Sessions/Session 07 - Vargoths Höhle\|Session 7]]:** Fand mit Leom die **Hintertür** von [[04 - Welt/Orte/Schauplätze/Dem Winter zum Trotz\|Dem Winter zum Trotz]]; Tao spähte durchs Fenster. Schlich nach oben, öffnete die Tür zu [[03 - NPCs/Hendrik Vaul\|Hendrik Vaul]]s Versteck — **Armbrustbolzen knapp daneben** — und nahm ihm die Beichte ab. Im Käfig-Kampf: **entangled den Skorpion** und traf dessen **Schwachstelle**; steckte den [[07 - Items/Skorpionstachel\|Skorpionstachel]] ein. Löste mit Raksha und Leom das **Edelstein-Rätsel**. Bekam eine [[07 - Items/Bernstein-Laterne\|Bernsteinlichtlampe]] für den Tunnel. Im Kampf gegen [[03 - NPCs/Vargoth\|Vargoth]] zusammen mit Leom für viel Schaden verantwortlich.
+- **[[05 - Sessions/Session 08 - Cornelius\|Session 8]]:** Auf der [[04 - Welt/Orte/Schauplätze/Burg Graustein\|Burg Graustein]] von [[03 - NPCs/Aramir Rith'kar\|Aramir Rith'kar]]s Zauber gelähmt, durchsucht (Laterne weg); soll in den Kerker.
 
 ## Backstory & Verbindungen
 - Verbindungen zur Party: siehe [[02 - Party/Connections\|Connections]].

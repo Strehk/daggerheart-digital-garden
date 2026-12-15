@@ -14,6 +14,7 @@
 - **Untypisch pragmatisch** für den Hof in [[04 - Welt/Orte/Schauplätze/Sternenfall\|Sternenfall]].
 - **Hegte insgeheim Zweifel** an der unfehlbaren Herrschaft der Hexenkönigin.
 - Logistisch klar, taktisch nüchtern, persönlich verbindlich.
+- Laut [[02 - Party/Raksha\|Raksha]] ([[05 - Sessions/Session 08 - Cornelius\|Session 8]]) **nicht so machtgierig wie andere Rith'kar** — Raksha kannte sie offenbar.
 
 ## Position
 - **Logistik-Ministerin** — verantwortlich u. a. für die Versorgungswege.

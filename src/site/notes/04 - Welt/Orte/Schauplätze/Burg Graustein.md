@@ -15,6 +15,8 @@
 ### Räume
 - **Spiegelsaal** — hier hörten wir den Streit zwischen [[03 - NPCs/Lady Juliana\|Lady Juliana]] und [[03 - NPCs/Magda\|Magda]].
 - **Audienzraum des Statthalters** — überraschend gemütlich: Wandteppiche, Holz, Sitzgelegenheiten, ein **Podest** vorne.
+- **Turmzimmer** — hier empfing uns Aramir in Session 8.
+- **Kerker** — dorthin ließ Aramir uns (bis auf Raksha) werfen.
 
 ## Fraktionen & Bewohner
 - [[04 - Welt/Fraktionen/Familie Rith'kar\|Familie Rith'kar]] — hält sich hier dem gemeinen Volk fern und schützt **nur sich** vor der Kälte. (Der Hauptsitz der Familie bleibt [[04 - Welt/Orte/Schauplätze/Sternenfall\|Sternenfall]] über [[04 - Welt/Orte/Siedlungen/Vestangen\|Vestangen]].)
@@ -25,6 +27,7 @@
 
 ## Was wir hier erlebt haben
 - **[[05 - Sessions/Session 03 - Audienz auf Burg Graustein\|Session 3]]:** Erstmals betreten — über die Brücke, Empfang durch Jonathan und Marike, Streit im Spiegelsaal, Audienz bei Aramir mit Auftrag und [[07 - Items/Schreiben des Statthalters\|Schreiben des Statthalters]].
+- **[[05 - Sessions/Session 08 - Cornelius\|Session 8]]:** Mit [[03 - NPCs/Marike Langersverd\|Marike Langersverd]] zurück zur Burg. Im **Turmzimmer** fliegt die Lügengeschichte auf, Raksha wird als **Aramirs Neffe „Cornelius"** erkannt; Aramir lähmt uns mit einem Zauber, nimmt die Laternen ab und lässt uns **in den Kerker** werfen.
 
 *Weitere Backlinks zu Sessions erscheinen automatisch unten.*
 

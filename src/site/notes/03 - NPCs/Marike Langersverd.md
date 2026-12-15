@@ -19,6 +19,7 @@
 - **[[05 - Sessions/Session 04 - Dem Winter zum Trotz\|Session 4]]:** **Lauerte uns am Morgen am Hafen auf.** [[02 - Party/Yuki\|Yuki]] versuchte (erfolglos?) mit ihr anzubändeln. Stellt eine **Truppe Soldat\*innen für die Inspektion der Lagerhäuser** zusammen; wir sollten uns mittags wiedertreffen — sind aber ohne sie weitergezogen.
 - **[[05 - Sessions/Session 05 - Das Sonnentheater\|Session 5]]:** Wir lassen ihr ausrichten, dass wir **nicht pünktlich** kommen — sie soll **schon einmal anfangen, sich umzusehen**. *(Handschrift: „Manke" — als Marike gelesen.)*
 - **[[05 - Sessions/Session 06 - Geschwisterschaft des Sommers\|Session 6]]:** Am Nachmittag ist eine **große Präsenz der Eisigen Faust** am Wasser und **durchsucht die Lagerhäuser** — vermutlich ihre Inspektion.
+- **[[05 - Sessions/Session 08 - Cornelius\|Session 8]]:** Begleitet uns mit **zwei Soldaten (Elf + Mensch)** zur [[04 - Welt/Orte/Schauplätze/Burg Graustein\|Burg Graustein]]. Ergebnis der Inspektion: **In den Lagerhäusern nichts gefunden**, die **Besitzer\*innen überprüft**, nichts aufgefallen. Die beiden Soldaten haben die **toten Fischer durchsucht** — nichts Besonderes. Als [[03 - NPCs/Aramir Rith'kar\|Aramir Rith'kar]] die fehlende Laterne sucht, **gibt sie ihm den Tipp zu [[03 - NPCs/Amelie\|Amelie]]**.
 
 ## Was wir wissen
 - Soldatin der [[04 - Welt/Fraktionen/Eisige Faust\|Eisige Faust]].
@@ -37,6 +38,8 @@
 ## Vermutungen / Theorien
 > [!note] Vermutung
 > - Berichtet sie **nur Aramir** — oder auch der [[04 - Welt/Fraktionen/Eisige Faust\|Eisige Faust]] bzw. ihrer Familie in [[04 - Welt/Orte/Siedlungen/Vestangen\|Vestangen]]? Aramir selbst hält die Faust „nicht für super gut".
+> - **Sie hat Amelie verraten** ([[05 - Sessions/Session 08 - Cornelius\|Session 8]]). Loyal zu Aramir — von ihr ist keine Hilfe zu erwarten.
+> - „In den Lagerhäusern nichts gefunden": Wirklich nichts — oder nichts, was sie uns sagen will? War das Lagerhaus vom **blutigen Zettel** überhaupt dabei?
 > - Eine Adlige aus Vestangen als einfache Soldatin auf Graustein: **Bewährung, Strafversetzung oder Platzierung** durch die Familie?
 
 ## Notizen

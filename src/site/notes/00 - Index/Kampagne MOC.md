@@ -29,17 +29,17 @@
 
 ## Letzte Session
 
-| Session                                                                       | Datum            |
-| ----------------------------------------------------------------------------- | ---------------- |
-| [[05 - Sessions/Session 07 - Vargoths Höhle\|Session 07 - Vargoths Höhle]] | October 24, 2026 |
+| Session                                                             | Datum             |
+| ------------------------------------------------------------------- | ----------------- |
+| [[05 - Sessions/Session 08 - Cornelius\|Session 08 - Cornelius]] | November 26, 2026 |
 
 { .block-language-dataview}
 
 ## Offene Plotfäden
 
-- [[01 - Mein Charakter/Plotfäden/Das Verschwinden von Lady Elara Vance\|Das Verschwinden von Lady Elara Vance]]
-- [[01 - Mein Charakter/Plotfäden/Die Sommer-Teeblätter\|Die Sommer-Teeblätter]]
 - [[01 - Mein Charakter/Plotfäden/Unregelmäßigkeiten in Fungaard\|Unregelmäßigkeiten in Fungaard]]
+- [[01 - Mein Charakter/Plotfäden/Die Sommer-Teeblätter\|Die Sommer-Teeblätter]]
+- [[01 - Mein Charakter/Plotfäden/Das Verschwinden von Lady Elara Vance\|Das Verschwinden von Lady Elara Vance]]
 
 { .block-language-dataview}
 

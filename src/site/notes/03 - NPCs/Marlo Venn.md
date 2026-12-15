@@ -15,6 +15,7 @@
 
 ## Was wir wissen
 - Führt das Gasthaus [[04 - Welt/Orte/Schauplätze/Purpurner Krug\|Purpurner Krug]], in dem die Party untergebracht ist.
+- **[[05 - Sessions/Session 08 - Cornelius\|Session 8]]:** [[02 - Party/Arion\|Arion]] bittet ihn **heimlich**, die **[[04 - Welt/Fraktionen/Tuchmacher\|Tuchmacher]] zu warnen**, dass sie Probleme bekommen könnten, weil wir etwas hochgenommen haben. Marlo hat also offenbar **einen Draht zu den Tuchmachern** — zumindest glaubt Arion das.
 
 ## Beziehungen
 - **Verbündete / Bekannte:** 
@@ -26,7 +27,7 @@
 
 ## Vermutungen / Theorien
 > [!note] Vermutung
-> 
+> - Ist Marlo **Kontaktmann der [[04 - Welt/Fraktionen/Tuchmacher\|Tuchmacher]]** — oder nur ein Wirt, der jeden kennt? Dann hören die Tuchmacher in unserem Gasthaus womöglich alles mit.
 
 ## Notizen
 - 

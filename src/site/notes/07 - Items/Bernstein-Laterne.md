@@ -25,7 +25,12 @@
 - **[[02 - Party/Raksha\|Raksha]]** fand **6 weitere** in der Kiste im Fischerboot → **mindestens 9** insgesamt.
 
 ## Aktueller Träger / Aufbewahrungsort
-- Bei der Party ([[02 - Party/Raksha\|Raksha]] hat den Beutel gesichert). Seit [[05 - Sessions/Session 07 - Vargoths Höhle\|Session 7]] tragen **[[01 - Mein Charakter/Lord Percival Ashwood\|Percy]], [[02 - Party/Arion\|Arion]], [[02 - Party/Yuki\|Yuki]] und [[02 - Party/Leowam Warmwasser\|Leom]] je eine** am Gürtel; der Rest beim Beutel.
+- ~~Bei der Party ([[02 - Party/Raksha\|Raksha]] hat den Beutel gesichert). Seit [[05 - Sessions/Session 07 - Vargoths Höhle\|Session 7]] tragen **[[01 - Mein Charakter/Lord Percival Ashwood\|Percy]], [[02 - Party/Arion\|Arion]], [[02 - Party/Yuki\|Yuki]] und [[02 - Party/Leowam Warmwasser\|Leom]] je eine** am Gürtel; der Rest beim Beutel.~~
+- **Stand nach [[05 - Sessions/Session 08 - Cornelius\|Session 8]]** (9 Laternen):
+  - **3** laut unserer Lügengeschichte „bei [[03 - NPCs/Vargoth\|Vargoth]] gefunden" — für [[03 - NPCs/Aramir Rith'kar\|Aramir Rith'kar]] bestimmt. Ob schon übergeben: nicht notiert.
+  - **4** (Percy, Arion, Yuki, Leom) von **Aramirs Soldat\*innen abgenommen** → bei Aramir auf der [[04 - Welt/Orte/Schauplätze/Burg Graustein\|Burg Graustein]].
+  - **1** bei [[02 - Party/Raksha\|Raksha]] — Aramir ließ „Cornelius" seine behalten.
+  - **1** bei [[03 - NPCs/Amelie\|Amelie]] (von Raksha). Aramir sucht sie dort, nach einem Tipp von [[03 - NPCs/Marike Langersverd\|Marike Langersverd]].
 
 ## Besonderheiten / Geheimnisse
 > [!note] Vermutung

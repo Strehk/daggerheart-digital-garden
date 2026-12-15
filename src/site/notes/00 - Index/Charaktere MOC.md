@@ -29,6 +29,7 @@
 
 | NPC                                                         | Ancestry             | Status |
 | ----------------------------------------------------------- | -------------------- | ------ |
+| [[03 - NPCs/Aramir Rith'kar\|Aramir Rith'kar]]           | \-                   | active |
 | [[03 - NPCs/Lillia Vess Rith'kar\|Lillia Vess Rith'kar]] | \-                   | active |
 | [[03 - NPCs/Skreev\|Skreev]]                             | Goblin               | active |
 | [[03 - NPCs/Vargoth\|Vargoth]]                           | unbekannt (Eiswesen) | dead   |
@@ -40,7 +41,6 @@
 | NPC                                                             | Rolle   | Zuletzt gesehen                                                              |
 | --------------------------------------------------------------- | ------- | ---------------------------------------------------------------------------- |
 | [[03 - NPCs/Amelie\|Amelie]]                                 | unknown | [[04 - Welt/Orte/Siedlungen/Kalthavn\|Kalthavn]]                          |
-| [[03 - NPCs/Aramir Rith'kar\|Aramir Rith'kar]]               | neutral | [[04 - Welt/Orte/Schauplätze/Burg Graustein\|Burg Graustein]]             |
 | [[03 - NPCs/Elia Sindari\|Elia Sindari]]                     | neutral | [[04 - Welt/Orte/Schauplätze/Graholm\|Graholm]]                           |
 | [[03 - NPCs/Fiona Filligreen\|Fiona Filligreen]]             | unknown | [[04 - Welt/Orte/Schauplätze/Verzaubertes Glück\|Verzaubertes Glück]]     |
 | [[03 - NPCs/Harandil Blitz\|Harandil Blitz]]                 | neutral | [[04 - Welt/Orte/Schauplätze/Sonnentheater\|Sonnentheater]]               |

@@ -53,6 +53,7 @@
 - **[[05 - Sessions/Session 05 - Das Sonnentheater\|Session 5]]:** [[03 - NPCs/Harandil Blitz\|Harandil Blitz]] will ihn **für sein Theaterstück**. Zeigt Harandil die [[07 - Items/Runen-Tonscheibe\|Runen-Tonscheibe]] → Hinweis auf [[03 - NPCs/Fiona Filligreen\|Fiona Filligreen]] ([[04 - Welt/Orte/Schauplätze/Verzaubertes Glück\|Verzaubertes Glück]], [[04 - Welt/Orte/Schauplätze/Graholm\|Graholm]]). **Schließt mit Percy die Battlebox**; spricht hinter der Bühne mit Harandil (Vorwurf: den Rith'kar in die Hände gespielt).
 - **[[05 - Sessions/Session 06 - Geschwisterschaft des Sommers\|Session 6]]:** Versucht mit Percy und Leom, Harandil vom **Missverständnis** zu überzeugen.
 - **[[05 - Sessions/Session 07 - Vargoths Höhle\|Session 7]]:** Weiß, dass **Wesen aus anderen Welten nur in ihrer eigenen Welt sterben** und sonst reinkarnieren. **Klaute ungesehen Tränke hinter Hendriks Theke und leerte die Kasse** (Charm Potion, Grindletooth Venom, Vial of Dark Smoke, Splitter → [[07 - Items/Tränke und Verbrauchsgüter\|Tränke und Verbrauchsgüter]]). Wurde mit Percy von [[03 - NPCs/Vargoth\|Vargoth]] als **Lügner** entlarvt (Skreev hatte geredet). **Erlegte Vargoth gemeinsam mit Percy** — Dolch und Teetablett.
+- **[[05 - Sessions/Session 08 - Cornelius\|Session 8]]:** Versteht sich **sehr gut mit [[03 - NPCs/Amelie\|Amelie]]**, redet mit ihr über **Bellmare** und gibt ihr den Mantel. Bittet **heimlich den Wirt [[03 - NPCs/Marlo Venn\|Marlo Venn]]**, die **[[04 - Welt/Fraktionen/Tuchmacher\|Tuchmacher]] zu warnen**, dass sie Probleme bekommen könnten, weil wir etwas hochgenommen haben. Auf der [[04 - Welt/Orte/Schauplätze/Burg Graustein\|Burg Graustein]] gelähmt und durchsucht (Laterne weg); soll in den Kerker.
 
 ## Backstory & Verbindungen
 - Verbindungen zur Party: siehe [[02 - Party/Connections\|Connections]].
@@ -61,6 +62,8 @@
 > [!note] Vermutung
 > - Wer ist „die andere Person in Noryndal", von der Arion erfahren hat — und wer hat ihm davon erzählt? Hängt das mit dem Grund seiner Reise zusammen?
 > - **Arion und die [[04 - Welt/Fraktionen/Tuchmacher\|Tuchmacher]]:** Er erkennt ihr Symbol und kennt [[03 - NPCs/Skreev\|Skreev]]s Namen, hält aber dicht. Kontakt aus [[04 - Welt/Orte/Siedlungen/Solentia\|Solentia]], von der Überfahrt mit [[03 - NPCs/Kapitän Arrik\|Kapitän Arrik]] — oder ist er selbst eingebunden?
+> - **Er warnt die Tuchmacher** über [[03 - NPCs/Marlo Venn\|Marlo Venn]] ([[05 - Sessions/Session 08 - Cornelius\|Session 8]]) — hinter dem Rücken der Gruppe. Woher weiß er, dass der Wirt sie erreicht? Das spricht eher für „eingebunden".
+> - **Bellmare:** Ort, Person, Institution? Etwas, das er mit Amelie gemeinsam hat — beide kommen von außerhalb Noryndals.
 
 ## Notizen
 - 

@@ -16,5 +16,6 @@
 | 5   | August 06, 2026    | [[05 - Sessions/Session 05 - Das Sonnentheater\|Session 05 - Das Sonnentheater]]                         |
 | 6   | September 17, 2026 | [[05 - Sessions/Session 06 - Geschwisterschaft des Sommers\|Session 06 - Geschwisterschaft des Sommers]] |
 | 7   | October 24, 2026   | [[05 - Sessions/Session 07 - Vargoths Höhle\|Session 07 - Vargoths Höhle]]                               |
+| 8   | November 26, 2026  | [[05 - Sessions/Session 08 - Cornelius\|Session 08 - Cornelius]]                                         |
 
 { .block-language-dataview}
