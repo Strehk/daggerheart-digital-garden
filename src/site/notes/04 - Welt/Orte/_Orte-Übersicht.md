@@ -83,11 +83,11 @@
 
 ### Siedlungen
 
-- [[04 - Welt/Orte/Siedlungen/Drakenby\|Drakenby]]
 - [[04 - Welt/Orte/Siedlungen/Estmark\|Estmark]]
 - [[04 - Welt/Orte/Siedlungen/Frederiks-Holm\|Frederiks-Holm]]
 - [[04 - Welt/Orte/Siedlungen/Fungaard\|Fungaard]]
 - [[04 - Welt/Orte/Siedlungen/Kalthavn\|Kalthavn]]
+- [[04 - Welt/Orte/Siedlungen/Drakenby\|Drakenby]]
 - [[04 - Welt/Orte/Siedlungen/Lydsund\|Lydsund]]
 - [[04 - Welt/Orte/Siedlungen/Norre Nebel\|Norre Nebel]]
 - [[04 - Welt/Orte/Siedlungen/Solentia\|Solentia]]
